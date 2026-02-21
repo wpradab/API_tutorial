@@ -1,0 +1,27 @@
+# Requisitos del Tutorial de APIs
+# Instalar todo: pip install -r requirements.txt
+
+# === CORE API ===
+fastapi>=0.104.0         # Framework principal para crear APIs
+uvicorn>=0.24.0          # Servidor ASGI para correr FastAPI
+python-multipart>=0.0.6  # Para recibir archivos en endpoints
+
+# === VALIDACIÓN DE DATOS ===
+pydantic>=2.0.0          # Validación de datos (incluido en FastAPI)
+
+# === BASE DE DATOS (Paso 04) ===
+# sqlite3 viene incluido con Python, no hay que instalar
+
+# === AUTENTICACIÓN (Paso 05) ===
+python-jose>=3.3.0       # Para JWT (opcional en el paso 05)
+
+# === PROCESAMIENTO DE IMÁGENES (Paso 06) ===
+Pillow>=10.0.0           # Librería de imágenes PIL/Pillow
+numpy>=1.24.0            # Operaciones numéricas
+
+# === DEEP LEARNING - ALEXNET (Paso 07) ===
+# NOTA: torch y torchvision son pesados (~2-3GB con CUDA, ~500MB CPU)
+# Instalar versión CPU: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# Instalar versión GPU (CUDA 11.8): pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+torch>=2.0.0
+torchvision>=0.15.0
